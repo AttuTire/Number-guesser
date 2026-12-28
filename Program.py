@@ -1,14 +1,18 @@
-import math
+#Import
+import random
+
+#Set variables
+MaxNumber = input("Max number:  ")
 input_ = 0
-number = 500
+number = random.randint(1, int(MaxNumber))
 input_ = input("Guess number:  ")
-if float(input_) != number:
-    while float(input_) != number:
-        if float(input_) == number:
-            print("Congratulations you got it right")
-        elif float(input_) > number:
+
+#Say if you got it right or wrong
+if int(input_) != number:
+    while int(input_) != number:
+        if int(input_) > number:
             input_ = input("Lower!  ")
-        elif float(input_) < number:
+        elif int(input_) < number:
             input_ = input("Higher!  ")
-else:
-    print("Congratulations you got it right")
+
+print("Congratulations you got it right")
