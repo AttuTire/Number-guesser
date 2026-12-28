@@ -1,5 +1,6 @@
 #Import
 import random
+import time
 
 #Set variables
 MaxNumber = input("Max number:  ")
@@ -8,9 +9,7 @@ number = random.randint(1, int(MaxNumber))
 input_ = input("Guess number:  ")
 Min_nm = 0
 Max_nm = MaxNumber
-if float(input_) != int(input_):
-    print("No decimals")
-    exit()
+points = 1
 
 #Say if you got it right or wrong
 if int(input_) != number:
@@ -21,17 +20,17 @@ if int(input_) != number:
                 Max_nm = int(input_)
             print("number is now between", Min_nm ,"and", Max_nm)
             input_ = input()
-            if float(input_) != int(input_):
-                print("No decimals")
-                exit()
         elif int(input_) < number:
             print("Higher!")
             if int(Min_nm) <= int(input_):
                 Min_nm = int(input_)
             print("number is now between", Min_nm ,"and", Max_nm)
             input_ = input()
-            if float(input_) != int(input_):
-                print("No decimals")
-                exit()
+        points += 1
+
 
 print("Congratulations you got it right")
+if points == 1:
+    print("You got",points, "point!")
+else:
+    print("You got",points, "points!")
