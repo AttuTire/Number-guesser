@@ -10,6 +10,7 @@ input_ = input("Guess number:  ")
 Min_nm = 0
 Max_nm = MaxNumber
 points = 1
+global output_ = ""
 
 #Say if you got it right or wrong
 if int(input_) != number:
@@ -36,3 +37,4 @@ if points == 1:
     print("You got",points, "point!")
 else:
     print("You got",points, "points!")
+
