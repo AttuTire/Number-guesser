@@ -10,7 +10,7 @@ input_ = input("Guess number:  ")
 Min_nm = 0
 Max_nm = MaxNumber
 points = 1
-global output_ = ""
+output_ = "hello"
 
 #Say if you got it right or wrong
 if int(input_) != number:
